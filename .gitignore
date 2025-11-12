@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs / env files
+.venv/
+venv/
+.env
+.envrc
+.python-version
+
+# Builds / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking / tooling
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+logs/
+*.log
+*.tmp
+*.temp
+
+# Artifacts
+mlruns/
+*.zip
+
+# Coursera keys / internal
+*ANSWER_KEY*
+
+# Windows Zone.Identifier sidecars (when extracted as files)
+Zone.Identifier
+*Zone.Identifier*
+*.Zone.Identifier
+**/Zone.Identifier
