@@ -1,0 +1,151 @@
+[
+  {
+    "id": 1,
+    "city": "Paris",
+    "days": 3,
+    "must_include": [
+      "museum",
+      "food"
+    ],
+    "avoid": [
+      "nightlife"
+    ],
+    "max_budget_per_day": 150
+  },
+  {
+    "id": 2,
+    "city": "London",
+    "days": 2,
+    "must_include": [
+      "park"
+    ],
+    "avoid": [
+      "luxury"
+    ],
+    "max_budget_per_day": 120
+  },
+  {
+    "id": 3,
+    "city": "Rome",
+    "days": 4,
+    "must_include": [
+      "history",
+      "food"
+    ],
+    "avoid": [
+      "extreme"
+    ],
+    "max_budget_per_day": 130
+  },
+  {
+    "id": 4,
+    "city": "Tokyo",
+    "days": 3,
+    "must_include": [
+      "tech",
+      "food"
+    ],
+    "avoid": [
+      "extreme"
+    ],
+    "max_budget_per_day": 170
+  },
+  {
+    "id": 5,
+    "city": "Paris",
+    "days": 2,
+    "must_include": [
+      "kid_friendly"
+    ],
+    "avoid": [
+      "luxury"
+    ],
+    "max_budget_per_day": 110
+  },
+  {
+    "id": 6,
+    "city": "London",
+    "days": 3,
+    "must_include": [
+      "museum"
+    ],
+    "avoid": [
+      "nightlife"
+    ],
+    "max_budget_per_day": 140
+  },
+  {
+    "id": 7,
+    "city": "Rome",
+    "days": 3,
+    "must_include": [
+      "history"
+    ],
+    "avoid": [
+      "nightlife"
+    ],
+    "max_budget_per_day": 100
+  },
+  {
+    "id": 8,
+    "city": "Tokyo",
+    "days": 2,
+    "must_include": [
+      "park",
+      "tech"
+    ],
+    "avoid": [
+      "luxury"
+    ],
+    "max_budget_per_day": 160
+  },
+  {
+    "id": 9,
+    "city": "Paris",
+    "days": 1,
+    "must_include": [
+      "viewpoint"
+    ],
+    "avoid": [
+      "extreme"
+    ],
+    "max_budget_per_day": 90
+  },
+  {
+    "id": 10,
+    "city": "London",
+    "days": 4,
+    "must_include": [
+      "history",
+      "park"
+    ],
+    "avoid": [
+      "extreme"
+    ],
+    "max_budget_per_day": 130
+  },
+  {
+    "id": 11,
+    "city": "Rome",
+    "days": 2,
+    "must_include": [
+      "food"
+    ],
+    "avoid": [
+      "nightlife"
+    ],
+    "max_budget_per_day": 110
+  },
+  {
+    "id": 12,
+    "city": "Tokyo",
+    "days": 3,
+    "must_include": [
+      "tech"
+    ],
+    "avoid": [
+      "luxury"
+    ],
+    "max_budget_per_day": 150
+  }
+]
