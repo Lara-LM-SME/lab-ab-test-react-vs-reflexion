@@ -1,4 +1,5 @@
 # A/B Testing ReAct vs. Reflexion — Lab Starter
+Repository: https://github.com/Lara-LM-SME/lab-ab-test-react-vs-reflexion
 
 **Files**
 - `agent_ab_test.ipynb` — the notebook learners complete.

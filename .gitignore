@@ -65,3 +65,9 @@ __pycache__/
 *Zone.Identifier*
 *.Zone.Identifier
 *:Zone.Identifier
+
+# Answer keys
+*ANSWER_KEY*
+
+# PDFs
+*.pdf
